@@ -1,0 +1,26 @@
+[
+  {
+    "id": "garden_bowl",
+    "name": "Garden Harvest Bowl",
+    "description": "Roasted seasonal vegetables, greens, grains and herb dressing.",
+    "price_from_inr": 349,
+    "image": "/assets/garden_bowl.webp",
+    "alt": "Illustration of a colorful harvest bowl"
+  },
+  {
+    "id": "tandoor_plate",
+    "name": "Smoky Tandoor Plate",
+    "description": "Charred spiced vegetables, saffron rice and tangy chutney.",
+    "price_from_inr": 429,
+    "image": "/assets/tandoor_plate.webp",
+    "alt": "Illustration of a smoky tandoor plate"
+  },
+  {
+    "id": "citrus_pasta",
+    "name": "Citrus Herb Pasta",
+    "description": "Creamy citrus-herb pasta, wilted greens and toasted seeds.",
+    "price_from_inr": 389,
+    "image": "/assets/citrus_pasta.webp",
+    "alt": "Illustration of citrus herb pasta"
+  }
+]
