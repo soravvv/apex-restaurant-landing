@@ -1,0 +1,25 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.dark {
+  composes: root;
+}
+
+.eyebrow {
+  composes: eyebrow from '../../../styles/layout.module.css';
+}
+
+.title {
+  font-size: var(--font-size-h2);
+}
+
+.dark .eyebrow {
+  color: var(--color-amber);
+}
+
+.dark .title {
+  color: var(--color-white);
+}

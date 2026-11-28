@@ -1,0 +1,96 @@
+.section {
+  padding-block: var(--space-7) var(--space-8);
+}
+
+/* Stacked on phones/tablets; copy left + artwork right from desktop up. */
+.inner {
+  composes: container from '../../../styles/layout.module.css';
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.eyebrow {
+  composes: eyebrow from '../../../styles/layout.module.css';
+  font-size: 0.75rem;
+}
+
+.title {
+  margin-top: var(--space-4);
+  font-size: var(--font-size-h1);
+  letter-spacing: -0.015em;
+}
+
+.titleLine {
+  display: block;
+}
+
+.body {
+  max-width: 30rem;
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-4);
+  width: 100%;
+  margin-top: var(--space-6);
+}
+
+/* Full-width buttons on phones, as in the mobile reference. */
+.actions a {
+  flex: 1 1 100%;
+}
+
+/* Rounded sage panel that clips the artwork. The supplied WebP has dark
+   pixels in its own rounded corners, so it is scaled up slightly inside the
+   panel to trim them away at every width. */
+.media {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--color-sage);
+}
+
+.media img {
+  width: 100%;
+  transform: scale(1.06);
+}
+
+@media (min-width: 768px) {
+  .eyebrow {
+    font-size: var(--font-size-sm);
+  }
+
+  .body {
+    font-size: var(--font-size-xl);
+  }
+
+  .actions a {
+    flex: 0 0 auto;
+    min-width: 13rem;
+  }
+
+  .media {
+    border-radius: var(--radius-xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: var(--space-10);
+  }
+}
