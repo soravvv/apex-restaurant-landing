@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+.vercel
+
+# Local environment files (this project needs none, but never commit them).
+.env
+.env.*
