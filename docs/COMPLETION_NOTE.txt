@@ -1,0 +1,54 @@
+APEX RESTAURANT INDIA — React Landing Page
+Job ID: tW8NnqJG2clGoEahqtGR
+Completed: 29 November 2026 (deadline 1 December 2026)
+Compensation: INR 864 (fixed, as agreed)
+
+GITHUB REPOSITORY
+https://github.com/soravvv/apex-restaurant-landing
+
+LIVE PREVIEW (Vercel, HTTPS)
+https://apex-restaurant-landing.vercel.app
+
+WHAT WAS DELIVERED
+- React 18 + Vite single-page app built from the supplied starter, with
+  function components and hooks only: Header, Hero, Menu (+ MenuCard),
+  RegistrationForm (+ FormField) and Footer, each in its own folder with
+  CSS Modules.
+- Semantic HTML5, Flexbox/Grid, mobile-first CSS from brand tokens; one
+  small global reset only.
+- Menu cards rendered from the client's menuItems.json; optimised WebP with
+  alt text; hero preloaded, menu images lazy-loaded.
+- Reservation form: controlled inputs; name, email syntax, today-or-later
+  date, 1-8 guests and optional notes validated; accessible field errors;
+  approved local confirmation; nothing transmitted or stored.
+- Airbnb React/JSX ESLint config (0 warnings) and 22 unit/component tests.
+- README, completed ACCEPTANCE_TEST_MATRIX.csv (20/20), Lighthouse reports
+  and screenshots in docs/. Clean commit history, one commit per step.
+
+LIGHTHOUSE (mobile, live URL, three runs)
+Performance 100 / 100 / 100 (required: 90 or more). Accessibility, Best
+Practices and SEO were 100 in every run. Lighthouse 12.2.1, headless Chrome 158,
+simulated slow 4G and 4x CPU slowdown. Reports: docs/lighthouse/.
+
+TESTS GENUINELY COMPLETED
+- Chromium (Claude desktop browser pane) with viewport emulation at 320,
+  390, 768, 1024 and 1440px: layout, no horizontal overflow, keyboard mobile
+  menu, every form rule, local confirmation, no network request on submit,
+  no console messages.
+- Google Chrome 158 headless: full-page screenshots at 768/1024/1440px and
+  Lighthouse.
+- Safari 26.6.2 and Firefox Developer Edition 162 (macOS): visual check of
+  the live page only.
+
+KNOWN LIMITATIONS / NOTES
+- Firefox and Safari were checked visually only; their consoles and form
+  interaction were not tested there.
+- Safari issue found and fixed during testing: the first build rendered a
+  blank page in Safari (Intl.NumberFormat RangeError on the INR price
+  format); fixed and retested.
+- Not tested on physical phones; mobile widths used emulation.
+- The design's "Our Story" link has no section or copy, so the header uses
+  "Contact" (footer contact details) instead.
+- Date and guests are two separate labelled fields, as the copy document
+  specifies.
+- The reservation form is intentionally local-only; no booking is made.
