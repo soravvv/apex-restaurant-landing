@@ -6,9 +6,13 @@ import styles from './Menu.module.css';
 const IMAGE_WIDTH = 900;
 const IMAGE_HEIGHT = 660;
 
+// Both digit options are set on purpose: INR defaults to 2 minimum fraction
+// digits, and Safari throws a RangeError if only the maximum is lowered
+// (Chrome and Firefox silently adjust), which blanked the whole page there.
 const priceFormatter = new Intl.NumberFormat('en-IN', {
   style: 'currency',
   currency: 'INR',
+  minimumFractionDigits: 0,
   maximumFractionDigits: 0,
 });
 
